@@ -4,7 +4,8 @@ window.ZQ_GROUPS = [
   { id: 'lessons', name: 'Interactive Lesson' },
   { id: 'biology', name: 'Biology Lab' },
   { id: 'physics', name: 'Physics Lab' },
-  { id: 'chemistry', name: 'Chemistry Lab' }
+  { id: 'chemistry', name: 'Chemistry Lab' },
+  { id: 'history', name: 'History World' }
 ];
 window.ZQ_DEMOS = [
   { slug: 'sound-lesson', group: 'lessons', title: 'How Sound Travels', chip: 'Adaptive · Voiced · 3D' },
@@ -13,5 +14,7 @@ window.ZQ_DEMOS = [
 
   { slug: 'optics-lab', group: 'physics', title: 'Optics Lab', chip: 'Physics · 3D' },
 
-  { slug: 'separation-lab', group: 'chemistry', title: 'Mixtures and Separation Lab', chip: 'Class 9 · Science' }
+  { slug: 'separation-lab', group: 'chemistry', title: 'Mixtures and Separation Lab', chip: 'Class 9 · Science' },
+
+  { slug: 'harappa', group: 'history', title: 'Harappa Explorer · Time Travel', chip: 'Class 6 · History' }
 ];
