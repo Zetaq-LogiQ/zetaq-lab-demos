@@ -1,0 +1,23 @@
+Virtual Microscope (CB-C8-SCI-02-GAME-MICROSCOPE) - credits (kept outside the sim's screens)
+
+3D SIMULATION
+- ZetaQ: lab bench, glassware, tools and school microscope built in code (ch02 video scene kit, sci.js: K.glass, K.lab, K.liquid,
+  K.surface, K.backdrop, buildMicroscope; onion bulb + piece from video scene S03). Microscope views of onion peel and cheek cells drawn
+  in code by ZetaQ so every labelled part sits exactly where it is. Steps and part names follow the NCERT book (Class 8 Science,
+  Curiosity, chapter 2, Activities 2.2 and 2.3).
+- three.js r170 (MIT licence, Copyright 2010-2024 Three.js Authors; licence header kept inside the app file).
+
+PHOTOS (shown inside the book cards)
+assets/onion_cells.jpg
+  File:Onion Cells Under the Microscope.jpg
+  by Syed Sajidul Islam, CC BY 4.0
+  https://commons.wikimedia.org/wiki/File:Onion_Cells_Under_the_Microscope.jpg
+  modified: resized to 819x900, JPEG q86
+assets/cheek_cells.jpg
+  File:Human Cheek Cells (Methylene Blue Stain).jpg
+  by Fritzmann2002, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Human_Cheek_Cells_(Methylene_Blue_Stain).jpg
+  modified: resized to 870x900, JPEG q86
+
+SOFTWARE
+- ZetaQ telemetry kit 1.2.2 + SIM ROUND adapter 1.0 (ONE STANDARD section 10). Music and sounds generated in the page (no voice).
